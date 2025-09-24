@@ -1,0 +1,17 @@
+id,name_km,name_en,lat,lon,services,phone,hours,region,updated_at
+clinic_001,មន្ទីរពេទ្យកាកបាទ,Calmette Hospital,11.5564,104.9282,"emergency,surgery,cardiology",+855-23-426-948,24/7,phnom_penh,1694361600
+clinic_002,មន្ទីរពេទ្យកុមារ,Children's Hospital,11.5489,104.9176,"pediatrics,emergency,vaccination",+855-23-427-112,06:00-22:00,phnom_penh,1694361600
+clinic_003,មន្ទីរពេទ្យភ្នំពេញ,Phnom Penh Hospital,11.5625,104.9311,"general,surgery,maternity",+855-23-991-000,24/7,phnom_penh,1694361600
+clinic_004,មន្ទីរពេទ្យព្រះកេសរ,Preah Kesar Hospital,11.5523,104.9198,"general,emergency,pharmacy",+855-23-430-116,24/7,phnom_penh,1694361600
+clinic_005,គ្លីនិកសុខភាព,Health Clinic,11.5456,104.9089,"general,consultation,pharmacy",+855-12-345-678,08:00-17:00,phnom_penh,1694361600
+clinic_006,មន្ទីរពេទ្យសៀមរាប,Siem Reap Hospital,13.3671,103.8448,"general,emergency,surgery",+855-63-761-119,24/7,siem_reap,1694361600
+clinic_007,គ្លីនិកអង្គការ MSF,MSF Clinic,13.3625,103.8523,"general,vaccination,maternal",+855-63-965-001,08:00-16:00,siem_reap,1694361600
+clinic_008,មន្ទីរពេទ្យបាត់ដំបង,Battambang Hospital,13.0957,103.1989,"general,surgery,emergency",+855-53-952-034,24/7,battambang,1694361600
+clinic_009,គ្លីនិកសហគមន៍,Community Clinic,13.0889,103.2156,"general,maternal,child_care",+855-53-730-123,07:00-15:00,battambang,1694361600
+clinic_010,មន្ទីរពេទ្យកំពង់ចាម,Kampong Cham Hospital,12.0045,105.4512,"general,emergency,pharmacy",+855-42-941-234,24/7,kampong_cham,1694361600
+clinic_011,គ្លីនិកធម្មជាតិ,Natural Health Clinic,11.5678,104.9345,"traditional_medicine,acupuncture,herbal",+855-23-567-890,09:00-18:00,phnom_penh,1694361600
+clinic_012,មន្ទីរពេទ្យកណ្ដាល,Central Hospital,11.5534,104.9267,"general,surgery,icu",+855-23-724-891,24/7,phnom_penh,1694361600
+clinic_013,គ្លីនិកធ្មេញ,Dental Clinic,11.5467,104.9123,"dental,oral_surgery,cleaning",+855-23-456-789,08:00-17:00,phnom_penh,1694361600
+clinic_014,មន្ទីរពេទ្យកម្ពុជា-ជប៉ុន,Cambodia-Japan Hospital,11.5612,104.9389,"general,surgery,cardiology,neurology",+855-23-991-100,24/7,phnom_penh,1694361600
+clinic_015,គ្លីនិកភ្នែក,Eye Clinic,11.5445,104.9078,"ophthalmology,eye_surgery,glasses",+855-23-334-556,08:00-16:00,phnom_penh,1694361600
+

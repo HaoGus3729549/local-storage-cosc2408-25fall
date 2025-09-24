@@ -1,0 +1,42 @@
+{
+  "name": "offline-health-storage",
+  "version": "1.0.0",
+  "description": "Offline-first health app storage system with cross-platform SDK",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "eslint packages/**/*.ts apps/**/*.ts",
+    "seed": "node datasets/seed/import.js",
+    "clean": "rm -rf packages/*/dist apps/*/dist node_modules/.cache",
+    "dev": "npm run dev --workspace=apps/debug-console"
+  },
+  "devDependencies": {
+    "@types/node": "^18.17.0",
+    "@typescript-eslint/eslint-plugin": "^6.4.0",
+    "@typescript-eslint/parser": "^6.4.0",
+    "eslint": "^8.47.0",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier": "^3.0.2",
+    "typescript": "^5.1.6",
+    "vitest": "^0.34.3"
+  },
+  "keywords": [
+    "offline-first",
+    "health",
+    "storage",
+    "sqlite",
+    "fts",
+    "cross-platform"
+  ],
+  "author": "Health Storage Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

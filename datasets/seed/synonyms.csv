@@ -1,0 +1,38 @@
+term,variant,lang
+fever,high temperature,en
+fever,hot body,en
+fever,temperature,en
+headache,head pain,en
+headache,migraine,en
+stomach,belly,en
+stomach,abdomen,en
+medicine,medication,en
+medicine,drug,en
+doctor,physician,en
+hospital,medical center,en
+emergency,urgent,en
+pharmacy,drugstore,en
+clinic,medical clinic,en
+treatment,therapy,en
+pain,ache,en
+cold,flu,en
+cough,coughing,en
+គ្រុនក្តៅ,ក្តៅខ្លួន,km
+គ្រុនក្តៅ,មានកំដៅ,km
+ឈឺក្បាល,ក្បាលឈឺ,km
+ឈឺក្បាល,ឈឺចុកក្បាល,km
+ពោះ,ក្រពះ,km
+ពោះ,ចុកពោះ,km
+ឈឺពោះ,ពោះឈឺ,km
+ថ្នាំ,ឱសថ,km
+ថ្នាំ,ថ្នាំពេទ្យ,km
+គ្រូពេទ្យ,វេជ្ជបណ្ឌិត,km
+មន្ទីរពេទ្យ,រោងពេទ្យ,km
+អាសន្ន,បន្ទាន់,km
+ឱសថស្ថាន,ហាងថ្នាំ,km
+គ្លីនិក,មណ្ឌលសុខភាព,km
+ព្យាបាល,ការព្យាបាល,km
+ឈឺ,ចុកឈឺ,km
+ផ្តាសាយ,ជំងឺផ្តាសាយ,km
+ក្អក,ក្អកៗ,km
+

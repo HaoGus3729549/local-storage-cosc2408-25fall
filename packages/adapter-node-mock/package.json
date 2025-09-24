@@ -1,0 +1,35 @@
+{
+  "name": "@health-storage/adapter-node-mock",
+  "version": "1.0.0",
+  "description": "Node.js mock adapter for offline health storage system",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@health-storage/core": "file:../storage-core"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.6",
+    "vitest": "^0.34.3"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ],
+  "keywords": [
+    "storage",
+    "offline",
+    "health",
+    "sqlite",
+    "mock",
+    "adapter"
+  ],
+  "author": "Health Storage Team",
+  "license": "MIT"
+}
+

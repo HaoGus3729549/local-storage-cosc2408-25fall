@@ -1,0 +1,171 @@
+.version-panel {
+  background: #2d3748;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.version-panel h2 {
+  margin: 0 0 1.5rem 0;
+  color: #63b3ed;
+  font-size: 1.5rem;
+}
+
+.versions-list h3 {
+  margin: 0 0 1rem 0;
+  color: #e2e8f0;
+  font-size: 1.1rem;
+}
+
+.no-versions {
+  text-align: center;
+  color: #a0aec0;
+  font-style: italic;
+  padding: 2rem;
+}
+
+.versions-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.table-header,
+.table-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1.5fr 0.8fr;
+  gap: 1rem;
+  padding: 0.75rem;
+  align-items: center;
+}
+
+.table-header {
+  background: #1a202c;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.table-row {
+  background: #1a1a1a;
+  border-radius: 6px;
+  border: 1px solid #4a5568;
+  transition: all 0.2s;
+}
+
+.table-row:hover {
+  border-color: #63b3ed;
+  background: #2a2a2a;
+}
+
+.resource-key {
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #81c5c5;
+  word-break: break-all;
+}
+
+.version {
+  font-weight: 600;
+  color: #68d391;
+}
+
+.checksum {
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: #a0aec0;
+}
+
+.updated-at {
+  font-size: 0.85rem;
+  color: #a0aec0;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+.rollback-btn {
+  background: #e53e3e;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.2s;
+}
+
+.rollback-btn:hover {
+  background: #c53030;
+}
+
+.rollback-confirmation {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #1a1a1a;
+  border: 2px solid #e53e3e;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.rollback-confirmation p {
+  margin: 0 0 1rem 0;
+  color: #e2e8f0;
+}
+
+.confirmation-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.confirm-rollback {
+  background: #e53e3e;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.confirm-rollback:hover {
+  background: #c53030;
+}
+
+.cancel-rollback {
+  background: #4a5568;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-rollback:hover {
+  background: #2d3748;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .table-header {
+    display: none;
+  }
+
+  .table-row {
+    padding: 1rem;
+  }
+
+  .confirmation-buttons {
+    flex-direction: column;
+  }
+}

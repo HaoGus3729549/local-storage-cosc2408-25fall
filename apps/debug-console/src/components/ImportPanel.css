@@ -1,0 +1,166 @@
+.import-panel {
+  background: #2d3748;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.import-panel h2 {
+  margin: 0 0 1.5rem 0;
+  color: #63b3ed;
+  font-size: 1.5rem;
+}
+
+.import-instructions {
+  background: #1a1a1a;
+  border: 1px solid #4a5568;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.import-instructions h3 {
+  margin: 0 0 0.5rem 0;
+  color: #e2e8f0;
+  font-size: 1rem;
+}
+
+.import-instructions ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #a0aec0;
+}
+
+.import-instructions li {
+  margin-bottom: 0.5rem;
+}
+
+.import-controls {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.import-btn {
+  background: #38a169;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.import-btn:hover:not(:disabled) {
+  background: #2f855a;
+}
+
+.import-btn:disabled {
+  background: #4a5568;
+  cursor: not-allowed;
+}
+
+.file-info {
+  margin-top: 1rem;
+  color: #a0aec0;
+  font-size: 0.9rem;
+}
+
+.file-info p {
+  margin: 0.25rem 0;
+}
+
+.import-progress {
+  background: #1a1a1a;
+  border: 1px solid #4a5568;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #4a5568;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #63b3ed, #3182ce);
+  border-radius: 4px;
+  animation: progress 2s ease-in-out infinite;
+}
+
+@keyframes progress {
+  0% { width: 0%; }
+  50% { width: 70%; }
+  100% { width: 100%; }
+}
+
+.progress-text {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.error-message {
+  background: #e53e3e;
+  color: white;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.error-message h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+
+.import-example {
+  background: #1a1a1a;
+  border: 1px solid #4a5568;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.import-example h3 {
+  margin: 0 0 0.5rem 0;
+  color: #e2e8f0;
+  font-size: 1rem;
+}
+
+.import-example details {
+  margin-top: 0.5rem;
+}
+
+.import-example summary {
+  color: #63b3ed;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.import-example pre {
+  background: #2d3748;
+  color: #e2e8f0;
+  padding: 0.75rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-size: 0.8rem;
+  margin: 0.5rem 0 0 0;
+}
+
+@media (max-width: 768px) {
+  .import-controls {
+    padding: 0 1rem;
+  }
+
+  .import-btn {
+    width: 100%;
+    padding: 1rem;
+  }
+}
