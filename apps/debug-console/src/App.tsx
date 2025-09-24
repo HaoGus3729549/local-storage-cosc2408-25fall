@@ -8,34 +8,45 @@ import BenchmarkPanel from '@components/BenchmarkPanel'
 import './App.css'
 
 function App() {
+  console.log('App component rendering...')
   const [repository, setRepository] = useState<StorageRepository | null>(null)
   const [versions, setVersions] = useState<VersionEntry[]>([])
   const [isLoading, setIsLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
 
   useEffect(() => {
+    console.log('App useEffect triggered, calling initializeRepository')
     initializeRepository()
   }, [])
 
   const initializeRepository = async () => {
+    console.log('initializeRepository called')
     try {
       setIsLoading(true)
       setError(null)
+      console.log('Creating NodeMockAdapter...')
 
       const adapter = new NodeMockAdapter()
+      console.log('NodeMockAdapter created, calling init...')
+
       await adapter.init({
         dbPath: './data/health_storage.db',
         debug: true
       })
+      console.log('Adapter initialized successfully')
 
       setRepository(adapter)
+      console.log('Repository set, getting versions...')
 
       const versionList = await adapter.listVersions()
+      console.log('Versions retrieved:', versionList.length)
       setVersions(versionList)
 
     } catch (err) {
+      console.error('Error in initializeRepository:', err)
       setError(err instanceof Error ? err.message : 'initialization failed')
     } finally {
+      console.log('Setting isLoading to false')
       setIsLoading(false)
     }
   }

@@ -14,6 +14,21 @@ export default defineConfig({
   },
   server: {
     port: 3000,
-    open: true
+    open: true,
+    host: true,
+    hmr: {
+      port: 3001
+    }
+  },
+  build: {
+    sourcemap: true,
+    rollupOptions: {
+      output: {
+        manualChunks: undefined,
+      }
+    }
+  },
+  optimizeDeps: {
+    include: ['@health-storage/core', '@health-storage/adapter-node-mock']
   }
 })
